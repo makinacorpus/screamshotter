@@ -145,7 +145,7 @@ watchdog.unref();
           '--disable-default-apps',
           '--disable-domain-reliability',
           '--disable-extensions',
-          '--disable-features=AudioServiceOutOfProcess,IsolateSandboxedIframes',
+          '--disable-features=AudioServiceOutOfProcess,IsolateSandboxedIframes,HttpsUpgrades,HttpsFirstBalancedModeAutoEnable,HttpsFirstModeV2ForEngagedSites,HttpsFirstModeV2ForTypicallySecureUsers,LocalNetworkAccessChecks',
           '--disable-hang-monitor',
           '--disable-ipc-flooding-protection',
           '--disable-popup-blocking',

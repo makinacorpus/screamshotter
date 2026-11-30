@@ -4,6 +4,8 @@ CHANGELOG
 2.3.3+dev    (XXXX-XX-XX)
 -------------------------
 
+* Disable rewriting http to https requests in screenshots.
+
 
 2.3.3        (2026-11-12)
 -------------------------
